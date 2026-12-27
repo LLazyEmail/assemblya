@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- chore: migrate auto-rebase to LLazyEmail/pr-rebase [`#80`](https://github.com/LLazyEmail/assemblya/pull/80)
 - fix: restore LLazyEmail organizationName (fork docusaurus identity) [`#72`](https://github.com/LLazyEmail/assemblya/pull/72)
 - ci: verify images display correctly in website build output [`#74`](https://github.com/LLazyEmail/assemblya/pull/74)
 - perf: smaller competitors/research images (brav batch 2/2) [`#76`](https://github.com/LLazyEmail/assemblya/pull/76)
@@ -247,6 +248,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore(changelog): regenerate after merged pull request [`c2baad0`](https://github.com/LLazyEmail/assemblya/commit/c2baad07518d8869378d926e3df8586b3070f4a3)
 - 111 [`f597033`](https://github.com/LLazyEmail/assemblya/commit/f5970335bdfdb0d195eb9466730eb318905ae077)
 - Update roadmap.md [`e3b2bf3`](https://github.com/LLazyEmail/assemblya/commit/e3b2bf37d0bba99e2ef7253f4ad05c58fc8cdf12)
+- chore: switch auto-rebase to LLazyEmail/pr-rebase [`3251504`](https://github.com/LLazyEmail/assemblya/commit/325150458ef63237dd65b628203f8f262f36c508)
+- chore(changelog): regenerate after merged pull request [`b5d6f2c`](https://github.com/LLazyEmail/assemblya/commit/b5d6f2c932bfa34b4aa8a49f8d6bf0c7c47dcb6b)
 - chore(changelog): regenerate after merged pull request [`76de438`](https://github.com/LLazyEmail/assemblya/commit/76de4382901348a5ae6821b2702ec51d883ea538)
 - chore(changelog): regenerate after merged pull request [`3dec6c6`](https://github.com/LLazyEmail/assemblya/commit/3dec6c6fb62b5f115cfb280b47d84beba98f7332)
 - chore: bump @mdx-js/react to ^3.1.0 [`617dea2`](https://github.com/LLazyEmail/assemblya/commit/617dea2dea5da390e8616ebfc07ef4447045c595)
